@@ -1,0 +1,4 @@
+Food,500.0
+Travel,3000.0
+Food,60.0
+Travel,250.0
